@@ -1,0 +1,2 @@
+Welcome to the Jeffery-the-space-whale wiki!
+Jeffery the space whale was made in 2015 as a dumb idea from the great mind of Randy Granahan. It is literally nothing. I have done nothing with it. The story for Jeffery the Space Whale is that Jeffery the space whale beat up some space sharks or something. 
